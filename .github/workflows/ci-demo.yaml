@@ -5,4 +5,4 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - name: Demo pipeline
-        run: "This is demo pipeline"
+        run: echo "This is demo pipeline"
